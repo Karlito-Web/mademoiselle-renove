@@ -1,0 +1,16 @@
+{% extends 'bases/base.html.twig' %}
+
+{% block content %}
+
+    <div class="fixed-title"><span>{{ page.title|e }}</span></div>
+    <!--=============== content  ===============-->
+    <div class="container-fluid text-start">
+        <div class="row">
+            {% for module in page.collection() %}
+                {{ module.content|raw }}
+            {% endfor %}
+            <div class="clearfix"></div>
+        </div>
+    </div>
+    <!-- Content end  -->
+{% endblock %}

@@ -1,0 +1,31 @@
+enabled: true
+showchildpages:
+  enabled: false
+name: 'mademoiselle-renove'
+color: green
+
+datas:
+  address: "30 rue Monplaisir"
+  zipcode: "92140"
+  city: "Clamart"
+  mail: contact@mademoisellerenove.fr
+  phone: '0663275745'
+  website: https://www.mademoisellerenove.fr
+  instagram: https://www.instagram.com/mademoisellerenove
+  google_maps: https://maps.app.goo.gl/NKNjEAv28KGLpP4H9
+  latitude: 48.79374362779005
+  longitude: 2.258240525153881
+  # facebook: https://www.facebook.com/mademoisellerenove
+  # twitter: https://www.twitter.com/mademoisellerenove
+  # linkedin: https://www.linkedin.com/company/mademoisellerenove
+  # youtube: https://www.youtube.com/channel/mademoisellerenove
+  # tiktok: https://www.tiktok.com/@mademoisellerenove
+  # pinterest: https://www.pinterest.com/mademoisellerenove
+  # reddit: https://www.reddit.com/r/mademoisellerenove
+  # telegram: https://t.me/mademoisellerenove
+  # whatsapp: https://wa.me/mademoisellerenove
+  # viber: https://viber.com/mademoisellerenove
+  # skype: https://skype.com/mademoisellerenove
+  # discord: https://discord.com/mademoisellerenove
+  # slack: https://slack.com/mademoisellerenove
+  # twitch: https://twitch.com/mademoisellerenove

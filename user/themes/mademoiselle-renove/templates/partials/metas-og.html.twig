@@ -1,0 +1,37 @@
+
+{% spaceless %}{% endspaceless %}
+{# Title #}
+{% if page.title %}
+{% set title = page.title|e('html') ~ ' | ' ~ site.title|e('html') %}
+{% else %}
+{% set title = site.title|e('html') %}
+{% endif %}
+{# OG Méta #}
+<meta property="og:site_name" content="{{ site.title|e('html') }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{site.metadata.description}}">
+<meta property="og:url" content="{{ base_url_absolute }}">
+<meta property="og:image" content="{{ theme_url }}/assets/images/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="al:web:url" content="{{ base_url_absolute }}">
+<meta property="al:web:should_fallback" content="true">
+{# <meta name="referrer" content="no-referrer-when-downgrade"> #}
+{# <meta name="twitter:site" content="@lemondefr"> #}
+{# <meta name="twitter:url" content="{{url}}"> #}
+{# <meta name="twitter:card" content="summary"> #}
+{# <meta name="twitter:image" content="https://asset.lemde.fr/medias/img/social-network/default.png"> #}
+{# <meta name="twitter:title" content="Le Monde - Toute l’actualité en continu"> #}
+{# <meta name="twitter:description" content="International, Economie, Environnement … La référence, partout, tout le temps."> #}
+{# <meta name="msapplication-tileimage" content="/bucket/resources/front/static/img/logos/tile.png"> #}
+{# <meta name="msapplication-tooltip" content="Le Monde.fr"> #}
+{# <meta name="msapplication-navbutton-color" content="#000"> #}
+{# <meta name="msapplication-starturl" content="/"> #}
+{# <meta name="msapplication-task" content="name=A la Une;action-uri=/;icon-uri=https://www.lemonde.fr/bucket/resources/front/img/ico/une.e1517ea3c42e6ea0.ico"> #}
+{# <meta name="msapplication-task" content="name=International;action-uri=/international/;icon-uri=https://www.lemonde.fr/bucket/resources/front/img/ico/international.452251096fe0a0ff.ico"> #}
+{# <meta name="msapplication-task" content="name=Politique;action-uri=/politique/;icon-uri=https://www.lemonde.fr/bucket/resources/front/img/ico/politique.db71da30d7a55b75.ico"> #}
+{# <meta name="msapplication-task" content="name=Economie;action-uri=/economie/;icon-uri=https://www.lemonde.fr/bucket/resources/front/img/ico/economie.d73cd0ca7a414c9a.ico"> #}
+{# <meta name="msapplication-task" content="name=Sport;action-uri=/sport/;icon-uri=https://www.lemonde.fr/bucket/resources/front/img/ico/sport.809921f6c3e340f4.ico"> #}

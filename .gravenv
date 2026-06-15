@@ -1,0 +1,12 @@
+# cache:
+#   enabled: false
+# twig:
+#   cache: false
+# debugger:
+#   enabled: true
+
+system.cache.enabled=false
+system.twig.cache=false
+system.debugger.enabled=true
+
+GRAV_ENVIRONMENT=dev

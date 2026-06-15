@@ -1,0 +1,31 @@
+{% extends 'bases/base.html.twig' %}
+
+{% block content %}
+    <!-- Fixed title-->
+    <div class="fixed-title"><span>Témoignage</span></div>
+
+<!-- Testimonials   -->
+<section class="parallax-section small-padding" id="section5">
+    <div class="overlay"></div>
+    <div class="bg" style="background-image:url({{ url('theme://assets/images/bg/1.jpg') }})" data-top-bottom="transform: translateY(150px);" data-bottom-top="transform: translateY(-150px);"></div>
+    <div class="container">
+
+        {{ content|raw }}
+
+        <div class="separator-image"><img src="{{ url('theme://assets/images/separator-1.png') }}" alt="{{ site.title }}"></div>
+        <div class="testimonials-slider-holder">
+            <div class="testimonials-slider owl-carousel">
+            {% for module in page.collection() %}
+                {{ module.content|raw }}
+            {% endfor %}
+            </div>
+            <div class="customNavigation">
+                <a class="next-slide transition"><i class="fa fa-angle-right"></i></a>
+                <a class="prev-slide transition"><i class="fa fa-angle-left"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Testimonials end -->
+
+{% endblock %}

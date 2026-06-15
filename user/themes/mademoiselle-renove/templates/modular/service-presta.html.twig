@@ -1,0 +1,15 @@
+
+<!-- Team   -->
+<section id="section2">
+    <div class="container">
+        <h2 class="text-vert">{{ page.title|striptags }}</h2>
+        <div class="separator-image"><img src="{{ url('theme://assets/images/separator-2.png') }}" alt="{{ site.title }}"></div>
+        <p class="text-center">{{ page.content|striptags }}</p>
+        <ul class="team-holder">
+        {% for module in page.collection() %}
+            {{ module.content|raw }}
+        {% endfor %}
+        </ul>
+    </div>
+</section>
+<!--// Team \\-->

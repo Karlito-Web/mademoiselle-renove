@@ -1,0 +1,26 @@
+{% extends 'bases/base.html.twig' %}
+
+{% block content %}
+<div class="content-holder elem scale-bg2 transition3">
+    <!--  Page title    -->
+    <div class="fixed-title"><span>Contact</span></div>
+    <!--  Page title end   -->
+    <!--  Page navigation   -->
+    <div class="scroll-page-nav">
+        <ul>
+            <li><a href="#section1"></a><span>Détails</span></li>
+            <li><a href="#section3"></a><span>Contacter</span></li>
+            <li><a href="#section2"></a><span>Emplacement</span></li>
+        </ul>
+    </div>
+    <!--  Page navigation  end -->
+    <div class="content full-height">
+        {% for module in page.collection() %}
+            {{ module.content|raw }}
+        {% endfor %}
+    </div>
+    <!-- Content end  -->
+    <!-- Share container  -->
+    <div class="share-container isShare"></div>
+</div>
+{% endblock %}

@@ -1,0 +1,43 @@
+title: "Portfolio Single"
+'@extends':
+    type: default
+    context: blueprints://pages
+
+
+form:
+  validation: strict
+  fields:
+    tabs:
+      type: tabs
+      active: 1
+
+      fields:
+        gallery:
+          type: tab
+          ordering@: 1
+          title: "Informations"
+
+          fields:
+            header.custom.date:
+              autocomplete: off
+              label: 'Date du Projet'
+              placeholder: 2025
+              size: small
+              type: number
+              validate:
+                required: true
+                type: int
+                min: 2000
+                max: 2100
+
+            header.custom.surface:
+              autocomplete: off
+              label: 'Surface en m²'
+              placeholder: 10
+              size: small
+              type: number
+              validate:
+                required: true
+                type: number
+                min: 0
+                max: 65536

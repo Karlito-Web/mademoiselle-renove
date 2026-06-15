@@ -1,0 +1,32 @@
+name: Mademoiselle Renove
+slug: mademoiselle-renove
+type: theme
+version: 0.9.0
+description: "Mademoiselle Rénove - Création d'intérieur, dressing, cuisine sur mesure : découvrez mes services de réagencement et de travaux d'intérieur dans les Hauts-de-Seine."
+keywords: grav, theme, etc
+icon: palette
+author:
+  name: Giancarlo PALUMBO
+  email: g.palumbo151180@gmail.com
+homepage: https://bitbucket.org/karlito-web/mademoiselle-renove/
+# demo: http://grav.mademoiselle-renove.kw/
+bugs: https://bitbucket.org/karlito-web/mademoiselle-renove/issues
+readme: https://bitbucket.org/karlito-web/mademoiselle-renove/src/main/README.md
+license: MIT
+
+dependencies:
+  - { name: grav, version: '>=1.7.0' }
+
+form:
+  validation: loose
+  fields:
+    dropdown.enabled:
+        type: toggle
+        label: Dropdown in Menu
+        highlight: 1
+        default: 1
+        options:
+          1: PLUGIN_ADMIN.ENABLED
+          0: PLUGIN_ADMIN.DISABLED
+        validate:
+          type: bool

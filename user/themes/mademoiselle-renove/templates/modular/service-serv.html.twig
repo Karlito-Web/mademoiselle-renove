@@ -1,0 +1,25 @@
+
+{% set image = page.media.images|first %}
+
+<!-- services -->
+<section class="section-columns" id="section4">
+    <div class="section-columns-img">
+        <div class="bg transition" style="background-image:url({{ image.url }})"></div>
+    </div>
+    <div class="section-columns-text">
+        <div class="custom-inner" style="padding-top: 20px;">
+            <div class="container">
+                <h2>{{ page.title|raw }}</h2>
+                <div class="separator"></div>
+                <div class="clearfix"></div>
+                <h3 class="subtitle">{{ page.content|striptags }}</h3>
+                <ul class="servicses-holder">
+                {% for module in page.collection() %}
+                    {{ module.content|raw }}
+                {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<!--// Services end \\-->

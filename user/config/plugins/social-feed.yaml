@@ -1,0 +1,14 @@
+enabled: true
+enablessl: true
+certpath: null
+mail: null
+twitter_consumer_key: null
+twitter_consumer_secret: null
+facebook_api_version: '17.0'
+instagram_api_version: '17.0'
+instagram_stories: true
+instagram_media: true
+instagram_feeds:
+  -
+    userid: '1340397054392484'
+    access_token: b885afc1e55f9cd38f92e9d8302b7299

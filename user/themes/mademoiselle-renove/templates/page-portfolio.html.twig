@@ -1,0 +1,45 @@
+{% extends 'bases/base.html.twig' %}
+
+{% block content %}
+
+{% set taxlist    = children_only is defined ? taxonomylist.getChildPagesTags(of_page, children_only) : taxonomylist.get() %}
+{% set tags       = taxlist.tag %}
+{% set categories = taxlist.category %}
+
+<div class="content-holder elem scale-bg2 transition3">
+    <!--=============== Content  ===============-->
+    <div class="content full-height">
+        <div class="fixed-title"><span>Portfolio</span></div>
+        <!-- Portfolio counter  -->
+        <div class="count-folio">
+            <div class="num-album"></div>
+            <div class="all-album"></div>
+        </div>
+        <!-- Portfolio counter end -->
+{#        <div class="filter-holder column-filter">#}
+{#            <div class="filter-button">Filter <i class="fa fa-long-arrow-down"></i></div>#}
+{#            <div class="gallery-filters hid-filter">#}
+{#                <a href="{{ page.url }}" class="gallery-filter transition2 gallery-filter_active" data-filter="*">All Albums</a>#}
+{#            {% for value, number in tags %}#}
+{#                <a href="javascrip:void(0);" class="gallery-filter transition2" data-filter=".{{ value|lower }}">{{ value }}</a>#}
+{#            {% endfor %}#}
+{#            </div>#}
+{#        </div>#}
+        <!--=============== portfolio holder ===============-->
+        <div class="resize-carousel-holder">
+            <div class="p_horizontal_wrap">
+                <div id="portfolio_horizontal_container">
+                    {% for child in page.collection() %}
+                        {% include 'partials/portfolio-item.html.twig' with {'blog': page, 'page': child} %}
+                    {% endfor %}
+                </div>
+                <!--portfolio_horizontal_container end-->
+            </div>
+            <!--p_horizontal_wrap end-->
+        </div>
+    </div>
+    <!-- Content end -->
+    <!-- Share container -->
+    <div class="share-container isShare"></div>
+</div>
+{% endblock %}

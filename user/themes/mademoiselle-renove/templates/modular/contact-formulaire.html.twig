@@ -1,0 +1,31 @@
+
+<!-- form  -->
+<section class="flat-form" id="section3">
+    <div class="container">
+        <h2 class="text-vert">{{ page.title|striptags }}</h2>
+        <div class="row">{{ page.content|raw }}</div>
+        <div class="separator-image">
+            <img src="{{ url('theme://assets/images/separator-2.png')|e }}" alt="{{ site.title }}">
+        </div>
+        <div id="contact-form">
+            <div id="message"></div>
+            {% include "forms/contact.html.twig" with {form: forms('form-contact')} %}
+{#            {% include "forms/form.html.twig" with {form: forms('form-contact')} %}#}
+        </div>
+    </div>
+</section>
+
+{#<section class="clearfix w-100 text-start">#}
+
+{#{{#}
+{#    vardump(form, form.value.name, form.value.email, form.value.phone)#}
+{#}}#}
+
+{#{% for field in form.fields %}#}
+{#    <div>#}
+{#        <strong>{{ field.label }}</strong> : {{ vardump(field) }}#}
+{#    </div>#}
+{#{% endfor %}#}
+
+{#</section>#}
+<!--// form \\-->

@@ -1,0 +1,24 @@
+.github/
+.phan/
+/vendor/
+/webserver-configs/
+
+composer.lock
+backup/*
+!backup/.*
+cache/*
+!cache/.*
+assets/*
+!assets/.*
+logs/*
+!logs/.*
+images/*
+!images/.*
+user/data/*
+!user/data/.*
+user/accounts/*
+!user/accounts/.*
+
+# OS Generated
+.DS_Store*
+Thumbs.db

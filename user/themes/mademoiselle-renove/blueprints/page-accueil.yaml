@@ -1,0 +1,32 @@
+title: "Portfolio Single"
+'@extends':
+    type: default
+    context: blueprints://pages
+
+
+form:
+  validation: strict
+  fields:
+    tabs:
+      type: tabs
+      active: 1
+
+      fields:
+        gallery:
+          type: tab
+          ordering@: 1
+          title: "Portfolio"
+
+          fields:
+            header.custom.portofolio:
+              autocomplete: off
+              label: 'Nombre de Portfolio visible'
+              help: 'entre 1 et 10'
+              placeholder: 5
+              size: small
+              type: number
+              validate:
+                required: true
+                type: int
+                min: 1
+                max: 10

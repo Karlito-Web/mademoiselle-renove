@@ -1,0 +1,23 @@
+title: 'Mademoiselle Rénove'
+default_lang: fr
+author:
+  name: 'Giancarlo PALUMBO'
+  email: giancarlo.palumbo@karlito-web.com
+taxonomies:
+  - category
+  - tag
+metadata:
+  description: 'Mademoiselle Rénove - Création d''intérieur, dressing, cuisine sur mesure : découvrez mes services de réagencement et de travaux d''intérieur dans les Hauts-de-Seine.'
+  author: 'Giancarlo PALUMBO'
+  compagny: 'Karlito Web'
+  copyright: 'Mademoiselle Rénove'
+  keywords: 'réagencement, intérieur, dressing, cuisine, sur mesure, Hauts-de-Seine, Clamart, Chatillon'
+summary:
+  enabled: true
+  format: short
+  size: 300
+  delimiter: '==='
+redirects: null
+routes: null
+blog:
+  route: /blog

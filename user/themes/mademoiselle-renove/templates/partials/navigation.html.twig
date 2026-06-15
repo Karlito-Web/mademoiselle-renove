@@ -1,0 +1,12 @@
+<nav>
+    <ul>
+    {% for page in pages.children.visible %}
+        {% set current_page = (page.active or page.activeChild) ? 'act-link' : '' %}
+        <li>
+            <a class="{{ current_page|e }}" href="{{ page.url|e }}" title="{{ page.menu|e }}">
+                {{ page.menu|e }}
+            </a>
+        </li>
+    {% endfor %}
+    </ul>
+</nav>

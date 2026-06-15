@@ -1,0 +1,83 @@
+{% extends 'bases/base.html.twig' %}
+
+{% block content %}
+<!-- content-holder -->
+<div class="content-holder elem scale-bg2 transition3 slid-hol">
+    <!-- page title -->
+    <div class="fixed-title"><span>{{ page.title }}</span></div>
+    <!--// page title \\-->
+    <!-- content -->
+    <div class="content full-height">
+        <!-- description column -->
+        <div class="fixed-info-container">
+            <h3 class="text-vert">{{ page.title }}</h3>
+            <div class="separator"></div>
+            <div class="clearfix"></div>
+            <p>{{ page.content|raw }}</p>
+            <h4>Info</h4>
+            <ul class="project-details">
+                <li>
+                    <i class="fa-solid fa-ruler-combined text-vert"></i>
+                    <div class="pd-holder">
+                        <h5>{{ 'Superficie'|pluralize }} : {{ page.header.custom.surface }}&nbsp;m²</h5>
+                    </div>
+                </li>
+                <li>
+                    <i class="fa-regular fa-calendar text-vert"></i>
+                    <div class="pd-holder">
+                        <h5>Date : {{ page.header.custom.date }}</h5>
+                    </div>
+                </li>
+            </ul>
+            <div class="content-nav">
+                <ul>
+{#                    {% if not page.isLast %}#}
+                        <li><a href="{{ page.nextSibling.url }}"><i class="fa fa-long-arrow-left"></i></a></li>
+{#                    {% endif %}#}
+                    <li><span>/</span></li>
+{#                    {% if not page.isFirst %}#}
+                        <li><a href="{{ page.prevSibling.url }}"><i class="fa fa-long-arrow-right"></i></a></li>
+{#                    {% endif %}#}
+                </ul>
+                <div class="p-all">
+                    <a href="{{ page.parent.url }}"><i class="fa fa-th-large"></i></a>
+                </div>
+            </div>
+        </div>
+        <!--// description column \\-->
+        <!-- portfolio images -->
+        <div class="resize-carousel-holder vis-info">
+            <div class="swiper-container viom" id="horizontal-slider" data-mwc="1" data-mwa="0">
+                <div class="swiper-wrapper">
+                    {% for img in page.media.images %}
+                    <!-- loop -->
+                    <div class="swiper-slide">
+                        <div class="bg bg-slider" style="background-image:url({{ img.url }})"></div>
+                        <div class="zoomimage"><img src="{{ img.url }}" class="intense" alt=""><i class="fa fa-expand"></i></div>
+                        <div class="show-info">
+                            <span>Info</span>
+                            <div class="tooltip-info">
+                                <h5>{{ img.metadata.title }}</h5>
+                                <p>{{ img.metadata.caption }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--// loop \\-->
+                    {% endfor %}
+                </div>
+                <div class="pagination"></div>
+            </div>
+            <!-- slider navigation  -->
+            <div class="swiper-nav-holder hor hs">
+                <a class="swiper-nav arrow-left transition" href="javascript:void(0);"><i class="fa fa-angle-left"></i></a>
+                <a class="swiper-nav arrow-right transition" href="javascript:void(0);"><i class="fa fa-angle-right"></i></a>
+            </div>
+            <!--// slider navigation \\-->
+        </div>
+    </div>
+    <!--// Content \\-->
+    <!-- Share container  -->
+    <div class="share-container isShare" data-share="['facebook','pinterest','googleplus','twitter','linkedin']"></div>
+</div>
+<!--// content holder \\-->
+{% endblock %}

@@ -1,0 +1,8 @@
+{# Fonts #}
+{% do assets.addCss('theme://assets/css/all.min.css', 100) %}
+<!--=============== css  ===============-->
+{% do assets.addCss('theme://assets/css/outdoor/reset.css', 10) %}
+{% do assets.addCss('theme://assets/css/outdoor/plugins.css', 10) %}
+{% do assets.addCss('theme://assets/css/outdoor/style.css', 10) %}
+{% do assets.addCss('theme://assets/css/outdoor/yourstyle.css', 10) %}
+{{ assets.css()|raw }}

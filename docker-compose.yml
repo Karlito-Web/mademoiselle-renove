@@ -1,0 +1,18 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: "E:/Grav/docker/Dockerfile"
+    container_name: php82
+    restart: always
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+    environment:
+      SERVER_NAME: ":80"
+      APP_ENV: "dev"
+      APP_DEBUG: "1"
+      XDEBUG_MODE: "off"
+
+# http://localhost:8080/

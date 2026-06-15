@@ -1,0 +1,5 @@
+{% do assets.addJs('jquery', 100) %}
+{% do assets.addJs('theme://assets/js/outdoor/plugins.js', 100) %}
+{% do assets.addJs('theme://assets/js/outdoor/scripts.js', 100) %}
+{% do assets.addJs('theme://assets/js/all.min.js', 100) %}
+{{ assets.js()|raw }}

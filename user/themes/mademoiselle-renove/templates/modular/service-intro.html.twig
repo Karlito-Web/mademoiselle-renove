@@ -1,0 +1,17 @@
+
+{% set image = page.media.images|first %}
+
+<!-- Page title section -->
+<section class="parallax-section" id="section1">
+    <div class="overlay"></div>
+    <div class="bg" style="background-image:url({{ image.url }})" data-top-bottom="transform: translateY(200px);" data-bottom-top="transform: translateY(-200px);"></div>
+    <div class="container">
+        <h2>{{ page.title|raw }}</h2>
+        <div class="separator-image">
+            <img src="{{ url('theme://assets/images/separator-1.png') }}" alt="{{ site.title }}">
+        </div>
+        <h2 class="subtitle text-jaune">{{ page.content|striptags }}</h2>
+    </div>
+    <a class="custom-scroll-link sect-scroll" href="#section1"><i class="fa fa-angle-double-down"></i></a>
+</section>
+<!-- Page title section end-->

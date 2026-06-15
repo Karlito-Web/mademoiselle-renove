@@ -1,0 +1,19 @@
+enabled: true
+mailer:
+  engine: smtp
+  smtp:
+    server: sandbox.smtp.mailtrap.io
+    port: 2525
+    encryption: none
+    user: 36d2321826f5e4
+    password: 6e0e9c0438b106
+  sendmail:
+    bin: '/usr/sbin/sendmail -bs'
+content_type: text/plain
+debug: false
+from: 'Gian <giancarlo.palumbo@gmail.com>'
+to: 'Sako <g.palumbo151180@gmail.com>'
+cc: null
+bcc: null
+reply_to: null
+body: null

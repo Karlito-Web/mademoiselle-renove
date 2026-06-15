@@ -1,0 +1,26 @@
+<!--=============== Footer ===============-->
+<footer>
+    <div class="policy-box">
+        <span>&#169; {{ site.title }} {{ 'now'|date('Y') }} . All rights reserved. </span>
+        <ul>
+            <li><a href="mailto:{{ theme.datas.mail }}">{{ theme.datas.mail }}</a></li>
+            <li><a href="tel:{{ theme.datas.phone }}">{{ theme.datas.phone }}</a></li>
+            <li><a href="{{ base_url_absolute ~ '/mentions-legales.html' }}">Mentions Légales</a></li>
+        </ul>
+    </div>
+    <!-- footer social -->
+    <div class="footer-social">
+        <ul itemscope itemtype="https://schema.org/Organization">
+            <li><span itemprop="follows"><a href="{{ theme.datas.instagram }}" target="_blank" itemprop="url"><i class="fa-brands fa-instagram"></i></a></span></li>
+            <li><span itemprop="telephone"><a href="tel:{{ theme.datas.phone }}" target="_blank" itemprop="telephone"><i class="fa-brands fa-whatsapp"></i></a></span></li>
+            <li><span itemprop="email"><a href="mailto:{{ theme.datas.mail }}" target="_blank" itemprop="email"><i class="fa-regular fa-envelope"></i></a></span></li>
+{#            <li><a href="#" target="_blank" ><i class="fa fa-facebook"></i></a></li>#}
+{#            <li><a href="#" target="_blank"><i class="fa fa-twitter"></i></a></li>#}
+{#            <li><a href="#" target="_blank" ><i class="fa fa-pinterest"></i></a></li>#}
+{#            <li><a href="#" target="_blank" ><i class="fa fa-tumblr"></i></a></li>#}
+        </ul>
+    </div>
+    <!-- footer social end -->
+    <div class="to-top"><i class="fa fa-angle-up"></i></div>
+</footer>
+<!-- footer end -->
